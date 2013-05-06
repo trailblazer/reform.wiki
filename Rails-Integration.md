@@ -26,13 +26,13 @@ end
 #### app/forms/user_profile_form.rb
 ```ruby
 class UserProfileForm < Reform::Form
-  include Reform::Form::ActiveModel
   include DSL
-
-  model :user, on: :user
+  include Reform::Form::ActiveModel
 
   property :email,              on: :user
   properties [:gender, :age],   on: :profile
+
+  model :user, on: :user
 
   validates :email, :gender, presence: true
   validates :age, numericality: true
