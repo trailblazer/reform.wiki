@@ -1,5 +1,7 @@
 Reform makes it very simple to integration into a rails application.
 
+[A Sample Rails app using Reform.](https://github.com/gogogarrett/reform_example)
+
 ## Conventions / Configurations
 It is recommended to create a folder called `forms` directly under app to keep form classes organized. 
 
