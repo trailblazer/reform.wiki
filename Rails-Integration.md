@@ -78,7 +78,7 @@ class UsersController < ApplicationController
     @form = create_edit_form
     if @form.validate(params[:user])
       @form.save do |data, map|
-        user.update!(map[:user]])
+        user.update!(map[:user])
         user.profile.update!(map[:profile])
       end
     end 
