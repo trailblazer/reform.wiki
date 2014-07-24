@@ -1,5 +1,7 @@
 The idea is to fork/wrap simple_form or rewrite Rails' `FormBuilder`, adopt all the goodness for a quick form rendering implementation, and remove all the ugliness.
 
+## Fields_for
+
 ```ruby
 collection :songs do
   property :title
@@ -33,3 +35,13 @@ songs: [
 ]
 ```
 
+## Property names
+
+```
+{
+  album_attributes: {
+  }
+}
+```
+
+The `_attributes` suffix is an ugly hack from Rails, we don't need it in Reform. Again, this leads to a diverging JSON and form representation.
