@@ -45,3 +45,16 @@ songs: [
 ```
 
 The `_attributes` suffix is an ugly hack from Rails, we don't need it in Reform. Again, this leads to a diverging JSON and form representation.
+
+
+## Date Picker
+
+```
+release_date(1i)
+```
+
+This should be a hash like 
+
+```
+release_date: {"1i": ..}
+```
