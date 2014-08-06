@@ -42,19 +42,18 @@ end
 
 # app/controllers/profiles_controller.rb
 class ProfilesController < ApplicationController
+  respond_to :html, :js
+
   def new
     @form = ProfileForm.new(Profile.new)
   end
 
   def create
-    form = ProfileForm.new(Profile.new)
-    process_form(form, params[:profile]) do |data, map|
-      @profile = current_user.create_profile(map)
-      if @profile.save
-        respond_with @profile
-      else
-        redirect_to new_profile_path
-      end
+    @form = ProfileForm.new(Profile.new)
+    process_form(@form, params[:profile]) do |data, map|
+      profile = current_user.create_profile(map)
+      profile.save
+      respond_with profile
     end
   end
 end
@@ -63,7 +62,7 @@ end
 ### Form View:
 ```ruby
 # app/views/profiles/new.html.haml
-= form_for @form, remote: true do |f|
+= form_for @form, data: { remote: true } do |f|
   = f.text_field :name
   = f.text_field :occupation
   = f.text_field :academic_subject
