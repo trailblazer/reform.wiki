@@ -1,3 +1,4 @@
 * `property :getter` should be considered in `Form#new` when populating from the model - this saves from using an intermediant object and provides a place to "implement" form-specific scopes and queries.
 * `:readonly`/`writeable: false` to not even read a submitted value in `validate` (`:virtual` still assigns the value to the form, but doesn't write it).
 * Make `:empty`, `:virtual` etc better understandable. It confuses us.
+* Swap `property` and `:as` back around (Beth: I will have a look at the code to see if I can do a quick PR, but pact takes up pretty much all of my spare dev time)
