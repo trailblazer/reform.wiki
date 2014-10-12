@@ -2,3 +2,4 @@
 * `:readonly`/`writeable: false` to not even read a submitted value in `validate` (`:virtual` still assigns the value to the form, but doesn't write it).
 * Make `:empty`, `:virtual` etc better understandable. It confuses us.
 * Swap `property` and `:as` back around (Beth: I will have a look at the code to see if I can do a quick PR, but pact takes up pretty much all of my spare dev time)
+* Allow manual return mappings to the model without having to do a dirty override of `sync` - overrideable `post_sync` method or some other way to achieve this goal. `:setter` might work.
