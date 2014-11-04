@@ -1,4 +1,4 @@
-Note that this does not work if the date could be nil. If the date is nil, then the date_of_birth form will be nil too.
+Note that this does not work if the date could be nil. If the date is nil, then the date_of_birth form will be nil too, and the :day, :month, :year properties won't even be read.
 
 ```ruby
 require 'date'
