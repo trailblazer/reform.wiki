@@ -1,3 +1,5 @@
+Note that this does not work if the date could be nil. If the date is nil, then the date_of_birth form will be nil too.
+
 ```ruby
 require 'date'
 
