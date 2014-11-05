@@ -3,7 +3,7 @@ Handles multipart dates, allowing for the initial date to be nil.
 ```ruby
 require 'minitest/autorun'
 require 'date'
-require 'reform'
+require 'reform' # > 1.1.1
 
 Person = Struct.new(:date_of_birth)
 
@@ -17,7 +17,8 @@ class DateForm < Reform::Form
   def validate_date
     # Need a more elegant way to add error to base of date_of_birth.
     # Using :base will add the error to the Person object.
-    # Can't hardcode the message to "Date of birth ..." because this form can be used for
+    # Can't hardcode the message to "Date of birth ..."
+    # because this form can be used for
     # more than one date property.
     unless valid_date?
       errors.add(:'', "is not a valid date")
@@ -104,17 +105,17 @@ describe PersonForm do
       end
 
       describe "day" do
-        it 'returns an empty string' do
+        it 'returns nil' do
           assert_nil(subject.date_of_birth.day)
         end
       end
       describe "month" do
-        it 'returns an empty string' do
+        it 'returns nil' do
           assert_nil(subject.date_of_birth.month)
         end
       end
       describe "year" do
-        it 'returns an empty string' do
+        it 'returns nil' do
           assert_nil(subject.date_of_birth.year)
         end
       end
