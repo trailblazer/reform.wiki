@@ -41,7 +41,10 @@ class PersonForm < Reform::Form
 
   NilDate = Struct.new(:year, :month, :day)
 
-  property :date_of_birth, form: DateForm, populate_if_empty: NilDate, virtual: true
+  property :date_of_birth, 
+    form: DateForm, 
+    populate_if_empty: NilDate, 
+    virtual: true
 
   def date_of_birth
     super || DateForm.new(NilDate.new)
