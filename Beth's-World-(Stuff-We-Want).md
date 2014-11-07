@@ -12,4 +12,7 @@ class SomeContract < Reform::Contract
         
 end
 
+![Readonly, writeonly, virtual](http://s886.photobucket.com/user/bethesk/media/reform_zps7da0db81.jpg)
+
+
 ```
