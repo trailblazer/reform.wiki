@@ -13,6 +13,7 @@ class SomeContract < Reform::Contract
 end
 
 * Readonly, writeonly, virtual
+
 <a href="http://s886.photobucket.com/user/bethesk/media/reform_zps7da0db81.jpg.html" target="_blank"><img src="http://i886.photobucket.com/albums/ac67/bethesk/reform_zps7da0db81.jpg" border="0" alt=" photo reform_zps7da0db81.jpg"/></a>
 
 ```
