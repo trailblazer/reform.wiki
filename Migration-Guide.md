@@ -3,7 +3,7 @@
 * Please rename all `:as` to `:from`.
 * `:virtual` used to read from the model but did not write. This is now done via `writeable: false`.
 * `:empty` is now `:virtual`. It doesn't read or write.
-* When you use `:virtual` or `:empty` with the new 1.2/2.0 semantics, tell Reform to stop warning you about deprecations.
+* Once you use `:virtual` or `:empty` with the new 1.2/2.0 semantics and updated _all of your application forms_, tell Reform to stop warning you about deprecations.
 
     ```ruby
     Reform::Form.reform_2_0!
