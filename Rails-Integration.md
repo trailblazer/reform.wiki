@@ -32,7 +32,7 @@ class UserProfileForm < Reform::Form
   include Reform::Form::ActiveModel
 
   property :email,              on: :user
-  properties [:gender, :age],   on: :profile
+  properties :gender, :age,     on: :profile
 
   model :user, on: :user
 
