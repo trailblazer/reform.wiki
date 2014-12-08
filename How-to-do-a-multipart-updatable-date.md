@@ -3,11 +3,14 @@ Handles multipart dates, allowing for the initial date to be nil.
 ```ruby
 require 'minitest/autorun'
 require 'date'
-require 'reform' # > 1.1.1
+require 'reform' #  1.2.2
 
 Person = Struct.new(:date_of_birth)
 
 class DateForm < Reform::Form
+
+  reform_2_0!
+
   property :day
   property :month
   property :year
@@ -39,12 +42,15 @@ end
 
 class PersonForm < Reform::Form
 
+  reform_2_0!
+
   NilDate = Struct.new(:year, :month, :day)
 
-  property :date_of_birth, 
-    form: DateForm, 
-    populate_if_empty: NilDate, 
-    virtual: true
+  property :date_of_birth,
+    form: DateForm,
+    populate_if_empty: NilDate,
+    # virtual: true
+    writeable: false
 
   def date_of_birth
     super || DateForm.new(NilDate.new)
@@ -177,4 +183,5 @@ describe PersonForm do
     end
   end
 end
+
 ```
