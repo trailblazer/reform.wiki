@@ -1,0 +1,24 @@
+# Simple chaining/cascading
+
+To chain validations to _one_ prerequisite.
+
+```Ruby
+validates :username, :password, presence: true do
+  validate :password_ok?
+end
+```
+
+# Grouping
+
+Allows more prerequisite validations and unlimited nesting.
+
+```ruby
+group :syntax do
+  validates :email, :password, presence: true
+  validates :email, email: true # here, another validation that is not presence.
+end
+     
+group :authentication, after: :syntax do # runs only if syntax is correct
+  validate :password_ok?
+end
+```
