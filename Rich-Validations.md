@@ -22,3 +22,9 @@ group :authentication, after: :syntax do # runs only if syntax is correct
   validate :password_ok?
 end
 ```
+
+### Conditions
+
+```ruby
+group :syntax, if: -> {} do
+```
