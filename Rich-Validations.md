@@ -31,6 +31,20 @@ group :syntax, if: -> {} do
 
 ### Grouping and inheritance
 
+Redefining a group in an inherited form overwrites the group:
+
+```ruby
+RememberMeSignIn < SignIn
+  group :syntax do
+    validates :email, :password, presence: true
+    validates :email, email: true # here, another validation that is not presence.
+    validates :remember_me, :inclusion => {:in => [true, false]}
+  end
+end
+```
+
+Alternatively, you can define a different group:
+
 ```ruby
 RememberMeSignIn < SignIn
   group :more_syntax, next_to: :syntax do
@@ -39,8 +53,7 @@ RememberMeSignIn < SignIn
 end
 ```
 
-or (?)
-
+or extend the existing group with some extra validations
 
 ```ruby
 RememberMeSignIn < SignIn
