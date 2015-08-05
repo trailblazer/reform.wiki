@@ -28,3 +28,13 @@ end
 ```ruby
 group :syntax, if: -> {} do
 ```
+
+### Grouping and inheritance
+
+```ruby
+RememberMeSignIn < SignIn
+  group :more_syntax, next_to: :syntax do
+    validates :remember_me, :inclusion => {:in => [true, false]}
+  end
+end
+```
