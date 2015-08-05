@@ -23,6 +23,19 @@ group :authentication, after: :syntax do # runs only if syntax is correct
 end
 ```
 
+Or nest it directly
+
+```ruby
+group :syntax do
+  validates :email, :password, presence: true
+  validates :email, email: true # here, another validation that is not presence.
+
+  group :authentication do # runs only if syntax is correct
+    validate :password_ok?
+  end
+end
+```
+
 ### Conditions
 
 ```ruby
