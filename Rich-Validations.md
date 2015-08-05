@@ -36,6 +36,10 @@ RememberMeSignIn < SignIn
   group :more_syntax, next_to: :syntax do
     validates :remember_me, :inclusion => {:in => [true, false]}
   end
-  disable_group :authentication
 end
+```
+
+### Disabling groups
+```ruby
+disable_group :validation
 ```
