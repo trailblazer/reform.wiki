@@ -43,3 +43,8 @@ end
 ```ruby
 disable_group :validation
 ```
+
+### Disabling validations
+```ruby
+remove_validation :title, :presence
+```
