@@ -1,3 +1,5 @@
+NOTE: This is a proposal for a future feature of Reform. This feature is not implemented yet.
+
 # Simple chaining/cascading
 
 To chain validations to _one_ prerequisite.
