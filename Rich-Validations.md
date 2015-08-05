@@ -39,6 +39,17 @@ RememberMeSignIn < SignIn
 end
 ```
 
+or (?)
+
+
+```ruby
+RememberMeSignIn < SignIn
+  group :syntax, inherit: true do # will extend :syntax.
+    validates :remember_me, :inclusion => {:in => [true, false]}
+  end
+end
+```
+
 ### Disabling groups
 ```ruby
 disable_group :validation
