@@ -20,7 +20,7 @@ group :syntax do
   validates :email, email: true # here, another validation that is not presence.
 end
      
-group :authentication, after: :syntax do # runs only if syntax is correct
+group :authentication, if: :syntax do # runs only if syntax is correct
   validate :password_ok?
 end
 ```
@@ -62,7 +62,7 @@ Alternatively, you can define a different group:
 
 ```ruby
 RememberMeSignIn < SignIn
-  group :more_syntax, next_to: :syntax do
+  group :more_syntax, after: :syntax do
     validates :remember_me, :inclusion => {:in => [true, false]}
   end
 end
@@ -87,3 +87,8 @@ disable_group :validation
 ```ruby
 remove_validation :title, :presence
 ```
+
+# Options
+
+* `:if` with a symbol, the specified group must have been run successfully in order to evaluate the group.
+* `:after` will insert the group/validation after the specified one.
