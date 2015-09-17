@@ -8,6 +8,8 @@ def foo
 end
 ```
 
+_NICK:_ You can use `:default` to initialize `nil` values when creating the form. https://github.com/apotonick/disposable#defaults
+
 ## Set an initial value when form is created
 
 This is a separate use case to "provide a default if empty" shown above.
