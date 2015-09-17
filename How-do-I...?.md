@@ -1,14 +1,10 @@
-## Provide a default value if the model value is nil
+## Provide a default value if the model value is falsey
+
+Be aware that if `false` is a value value, it will get clobbered over by the default.
 
 ```ruby
-property :foo
-
-def foo
-  super || 'default'
-end
+property :foo, default: 'default'
 ```
-
-_NICK:_ You can use `:default` to initialize `nil` values when creating the form. https://github.com/apotonick/disposable#defaults
 
 ## Set an initial value when form is created
 
