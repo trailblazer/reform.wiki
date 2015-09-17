@@ -1,6 +1,4 @@
-## Provide a default value if the model value is falsey
-
-Be aware that if `false` is a value value, it will get clobbered over by the default.
+## Provide a default value if the model value is nil
 
 ```ruby
 property :foo, default: 'default'
