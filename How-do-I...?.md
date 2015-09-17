@@ -73,7 +73,7 @@ end
 
 ## Sort collection before presenting
 
-```
+```ruby
 class ListForm < Reform::Form
 
   collection :entries, form: ItemForm
