@@ -29,7 +29,7 @@ def initialize *args
 end
 ```
 
-## Make your collection form behave like a collection in the UI.
+## Make a collection form behave like a collection in the UI.
 
 ```ruby
 
