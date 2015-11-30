@@ -12,6 +12,7 @@ You can dynamically create a new entry for a nested model using JavaScript. It s
 
 ## Prerequisites
 
+- Ruby on Rails (this is Rails specific for the fields creation. Can be easily change!);
 - Trailblazer (I use Trailblazer with the `concepts` folder);
 - jQuery;
 - jQuery UI Sortable;
