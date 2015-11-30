@@ -230,7 +230,7 @@ end
 ### 3. Add some JavaScript
 
 **nested-form.js: A simple plugin I created. See the defaults at the bottom for available options!**
-```
+```javascript
 // ---------------------------------
 // ---------- Nested Form Plugin ----------
 // ---------------------------------
@@ -383,7 +383,7 @@ end
 **Now, call the plugin (the name must be pass to work properly!):**
 
 With data-attributes:
-```
+```haml
 %div.nested-form-attribute{ 'data-name': attribute_name }
 
 $('.nested-form-attribute').nestedForm();
@@ -404,7 +404,7 @@ I added a module in `Trailblazer::Operation` that I can include when I need Nest
 
 Also, I added a function to manage the `_destroy` parameters for associations. It exists in Ruby On Rails only so I added the feature for Reform.
 
-```
+```ruby
 class Trailblazer::Operation
   module NestedField
     private
@@ -450,7 +450,7 @@ end
 ```
 
 **Here is an example for a serialized field:**
-```
+```ruby
 include NestedField
 [...]
 def process(params)
@@ -464,7 +464,7 @@ end
 
 **Here is an example for an association field:**
 Create process:
-```
+```ruby
 include NestedField
 [...]
 def process(params)
@@ -477,7 +477,7 @@ end
 ```
 
 Update process (the transaction is optional, but a good practice):
-```
+```ruby
 include NestedField
 [...]
 def process(params)
@@ -503,22 +503,22 @@ end
 ### 4. Add it to your view
 
 **An example with the three types of fields:**
-```
+```ruby
 = concept('layout/form/nested/cell', @model, form: f, attribute_name: 'resources', label: 'Resources', fields: [{ type: :collection, name: :type, collection: @form.types_collection }, { type: :string, name: :value }, { type: :boolean, name: :required, label: 'Required?' }])
 ```
 
 ### Extra: if you are using Reform, here is an example
 
 **With serialized field:**
-```
+````ruby
 collection :filters, populate_if_empty: OpenStruct do
   property :position
   property :value
 end
-```
+````
 
 **With association field:**
-```
+````ruby
 collection :resources, skip_if: :skip_resources?, populate_if_empty: Resource do
   property :typeable_type
   property :value
@@ -529,4 +529,4 @@ end
 def skip_resources?(fragment, options)
   return fragment['value'].blank?
 end
-```
+````
