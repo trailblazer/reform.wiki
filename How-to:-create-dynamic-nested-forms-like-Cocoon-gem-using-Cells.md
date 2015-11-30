@@ -15,6 +15,7 @@ You can dynamically create a new entry for a nested model using JavaScript. It s
 - Trailblazer (I use Trailblazer with the `concepts` folder);
 - jQuery;
 - jQuery UI Sortable;
+- Underscore JS;
 - UIkit CSS framework with Almost flat theme (optional, this is the one I will use in my demo).
 
 ## Steps
