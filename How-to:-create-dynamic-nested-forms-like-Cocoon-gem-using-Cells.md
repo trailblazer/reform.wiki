@@ -405,7 +405,7 @@ I added a module in `Trailblazer::Operation` that I can include when I need Nest
 
 Also, I added a function to manage the `_destroy` parameters for associations. It exists in Ruby On Rails only so I added the feature for Reform.
 
-Note: You can put this code where you want depending on your architecture. For example, you can put it in `lib/traiblazer/operations/nested_field.rb` and include this file in your autoload path (with Rails).
+**Note:** You can put this code where you want depending on your architecture. For example, you can put it in `lib/traiblazer/operations/nested_field.rb` and include this file in your autoload path (with Rails).
 
 ```ruby
 class Trailblazer::Operation
