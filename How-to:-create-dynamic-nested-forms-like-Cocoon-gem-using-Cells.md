@@ -23,7 +23,7 @@ You can dynamically create a new entry for a nested model using JavaScript. It s
 ### 1. Add a cell to manage nested form
 
 **Here is my cell architecture:**
-```
+```ruby
 concepts
 -- layout
 ---- form
@@ -37,7 +37,7 @@ concepts
 I have layout-specific cells wrapped in a `layout` concept. You can put it wherever you like.
 
 **Here is the important classes use for the JavaScript (it is fully customisable in the plugin call):**
-```
+```haml
 .nested-form-attribute (global wrapper)
   .nested-form-wrapper (rows wrapper)
     .nested-form-row (row)
@@ -47,7 +47,7 @@ I have layout-specific cells wrapped in a `layout` concept. You can put it where
 ```
 
 **row.haml: Simply wrap the row inside a div, add the sort handle if it is sortable, add fields and add a remove button.**
-```
+```haml
 %div.nested-form-row.uk-margin-small-top
   - if sortable
     %div.nested-form-sort-handle
@@ -58,7 +58,7 @@ I have layout-specific cells wrapped in a `layout` concept. You can put it where
 ```
 
 **show.haml: Add a label, add a wrapper for all rows, add an add button and create the row template.**
-```
+```haml
 %div.nested-form-attribute.uk-form-row.uk-margin-small-top{ 'data-name': attribute_name }
   %label.uk-form-label= label
   %div.uk-form-controls
@@ -73,7 +73,7 @@ I have layout-specific cells wrapped in a `layout` concept. You can put it where
 ```
 
 **cell.rb: Generate the nested form. Actually, it supports three types of field: boolean, collection and string.**
-```
+```ruby
 module Layout::Form
   class Nested::Cell < Cell::Concept
     include ActionView::Helpers::FormOptionsHelper
@@ -186,7 +186,7 @@ end
 ### 2. Customize the look
 
 **Here is my LESS file for a complete exemple:**
-```
+```less
 .nested-form-attribute {
   .nested-form-wrapper {
     .uk-placeholder {
