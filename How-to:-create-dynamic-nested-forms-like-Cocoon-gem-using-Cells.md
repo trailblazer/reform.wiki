@@ -6,9 +6,9 @@ You can dynamically create a new entry for a nested model using JavaScript. It s
 
 ## Screenshots
 
-![Nested form](http://imgur.com/adImTr9)
+![Nested form](http://i.imgur.com/adImTr9.png)
 
-![Sorting nested form](http://imgur.com/adImTr9)
+![Sorting nested form](http://i.imgur.com/W2B9Duq.png)
 
 ## Prerequisites
 
