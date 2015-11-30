@@ -450,6 +450,8 @@ end
 
 **Here is an example for a serialized field:**
 ```
+include NestedField
+[...]
 def process(params)
   serialize_sanitize!(params[:thing], :filters)
 
@@ -462,6 +464,8 @@ end
 **Here is an example for an association field:**
 Create process:
 ```
+include NestedField
+[...]
 def process(params)
   sanitize!(params[:thing], :resources)
 
@@ -473,6 +477,8 @@ end
 
 Update process (the transaction is optional, but a good practice):
 ```
+include NestedField
+[...]
 def process(params)
   sanitize!(params[:thing], :resources)
 
