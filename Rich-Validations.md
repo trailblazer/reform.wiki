@@ -1,4 +1,4 @@
-NOTE: This is a proposal for a future feature of Reform. This feature is not implemented yet.
+NOTE: This document was used during the implementation of validation groups. See http://trailblazer.to/gems/reform/validation.html#validation-group for the current documentation of this feature.
 
 # Simple chaining/cascading
 
