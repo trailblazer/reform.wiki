@@ -7,6 +7,8 @@ Out of the box this will not work with ActiveModel inside a Reform object, for t
 1. `with_details?` is a method dynamically created by Rails for Boolean attributes. It does not exist in Reform
 2. `with_details` will be a non-coerced text attribute in Reform, not a boolean ("0" for false, and "1" for true), so `if: :with_details` won't work.
 
+**Solution**
+
 The solution is to provide your own `with_details?` in the Reform object. It has to handle few cases:
 
 1. A boolean value read back from the model
