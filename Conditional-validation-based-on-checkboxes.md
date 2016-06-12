@@ -18,6 +18,6 @@ def with_details?
 end
 ```
 
-### Alternative Approach with Coercion
+**Alternative Approach with Coercion**
 
 Alternatively you could coerce with_details to a boolean by redefining `with_details=` in the Reform object, which would allow you to do `if: :with_details`
