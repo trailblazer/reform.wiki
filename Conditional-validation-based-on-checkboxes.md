@@ -11,6 +11,6 @@ The solution is to provide your own `with_details?` in the Reform object:
 
 ```
 def with_details?
-  with_details == "1"
+  with_details != "0" # will also return true if with_details is 'true' and not '1'
 end
 ```
