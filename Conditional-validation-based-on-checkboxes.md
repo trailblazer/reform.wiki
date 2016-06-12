@@ -22,5 +22,4 @@ end
 
 **Alternative Approach with Coercion**
 
-Alternatively you could coerce with_details to true/false by redefining `with_details=` in the Reform object, which would allow you to do `if: :with_details`. This is a little trickier than it first appears since Ruby does not have a Boolean type.
-
+Alternatively you could coerce with_details to true/false by redefining `with_details=` in the Reform object, which would allow you to do `if: :with_details`.
