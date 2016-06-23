@@ -399,7 +399,7 @@ $('.my-attribute-name').nestedForm({
 });
 ```
 
-### 4. Some processing to do on the backend side
+### 5. Some processing to do on the backend side
 
 I added a module in `Trailblazer::Operation` that I can include when I need NestedField. In my JavaScript, I decide not to manage the position and just loop inside the given array to add them. If you want to manage them in the JavaScript, you can try angular double-binding or else. Feel free to do what you like! I have two functions for sanitization: one for associations and one for serialized field.
 
