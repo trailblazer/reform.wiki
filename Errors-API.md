@@ -31,7 +31,7 @@ Remember that when validating a nested form via reform Dry doesn't know that it'
 ## AMV
 
 ### Full Messages
-This simply returns a unique array of messages
+This simply returns a unique array of messages. They simply gsub the dots and capitalise each word of the symbol.
 ```ruby
 ["Name can't be blank", "Nested Another can't be blank"]
 ```
