@@ -42,9 +42,7 @@ Essentially the same as dry-v though no concept of hints.
 ```ruby
 { 
   name:   ["can't be blank"],
-  nested: { 
-    another: ["can't be blank"] 
-  } 
+  nested.another: ["can't be blank"] 
 }
 ```
 
