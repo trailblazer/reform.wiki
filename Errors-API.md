@@ -13,7 +13,7 @@ Remember that when validating a nested form via reform Dry doesn't know that it'
 { 
   name:   ["name must be filled", "must be string"],
   nested: { 
-    another: ["nested another must be filled"] 
+    another: ["another must be filled"] 
   } 
 }
 ```
