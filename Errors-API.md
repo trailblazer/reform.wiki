@@ -55,7 +55,3 @@ They added a new method to their API for a symbolised description:
 model.errors.details
 => {:email=>[{:error=>:blank}]}
 ```
-
-```ruby
-{:"attendees.contact_id"=>["can't be blank"], :scheduled_datetime=>["can't be blank"], :meeting_type_id=>["can't be blank"], :"location.address_line_one"=>["can't be blank"], :"location.town_city"=>["can't be blank"], :"location.postcode"=>["can't be blank"]}
-```
