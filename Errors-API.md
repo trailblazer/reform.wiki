@@ -37,12 +37,13 @@ This simply returns a unique array of messages
 ```
 
 ### Messages
-Essentially the same as dry-v though no concept of hints.
+Single level hash with nested models identified via dotted symbols. For collections the dotted symbol doesn't include the items index and the messages unique (i.e. you might have the same error on multiple collection objects but you'll only have one message showing in the main form)
 
 ```ruby
 { 
   name:   ["can't be blank"],
-  nested.another: ["can't be blank"] 
+  nested.another: ["can't be blank"], # nested model
+  nested.many: ["can't be blank"]  # nested collection
 }
 ```
 
