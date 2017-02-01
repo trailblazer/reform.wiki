@@ -30,6 +30,11 @@ Remember that when validating a nested form via reform Dry doesn't know that it'
 
 ## AMV
 
+```ruby
+errors.messages
+errors.full_messages
+```
+
 ### Full Messages
 This simply returns a unique array of messages
 ```ruby
