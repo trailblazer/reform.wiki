@@ -30,11 +30,6 @@ Remember that when validating a nested form via reform Dry doesn't know that it'
 
 ## AMV
 
-```ruby
-errors.messages
-errors.full_messages
-```
-
 ### Full Messages
 This simply returns a unique array of messages
 ```ruby
@@ -53,8 +48,11 @@ Essentially the same as dry-v though no concept of hints.
 }
 ```
 
-# rails 5 AM errors API includes a description designed for APIs:
+# Rails 5 AM errors API 
+
+They added a new method to their API for a symbolised description:
+
 ```ruby
-user.errors.details
+model.errors.details
 => {:email=>[{:error=>:blank}]}
 ```
