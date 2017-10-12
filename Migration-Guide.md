@@ -1,6 +1,6 @@
 ## Migration guide for new 2.0 semantics (optionally available since 1.2)
 
-The official migration guide is here: http://trailblazerb.org/gems/reform/upgrading-guide.html
+The official migration guide is here: http://trailblazer.to/gems/reform/upgrading-guide.html
 
 * Please rename all `:as` to `:from`.
 * `:virtual` used to read from the model but did not write. This is now done via `writeable: false`.
