@@ -115,8 +115,10 @@ If you want to provide default values from an external source then you can use d
 
 e.g. inside a controller
 
+```ruby
 def new
   form = MyForm.new(MyModel.new)
   form.deserialize(params)
   ...
 end
+```
